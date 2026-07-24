@@ -14,12 +14,12 @@
 
 ## 技术栈
 
-`TypeScript` · `React` · `Vue` · `Tauri` · `Electron` · `Python` · `Godot` · `Docker`
+`TypeScript` · `React` · `Vue` · `Tauri` · `Electron` · `Python` · `Docker`
 
 ## 其他方向
 
-- 棋类与桌面小游戏：象棋、五子棋、围棋、麻将、扫雷、数独等（部分已归档为练习系列）
-- 学习平台：`mathlab`（数学竞赛）、`llm-master`（LLM 课程）
+- 棋类：`xiangqi`、`gomoku-ultimate`（其余小游戏练习仓已归档）
+- 学习：`mathlab`（数学竞赛）
 - 文档与 Agent：`smart-doc-parser`、`nev-agent`
 
 ---
